@@ -9,6 +9,7 @@ Models are the actual type of coaster, each type historically having a distinct 
 - "payroll": Number of workers required to operate the ride
 
 
+## Values
 ```
 "model": {
         "classic wooden roller coaster": {
