@@ -1,1 +1,2 @@
-Welcome to the Text-Based-Amusement-Simulator wiki!
+# Welcome to the Text-Based-Amusement-Simulator wiki!
+---
