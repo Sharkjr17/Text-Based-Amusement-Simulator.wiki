@@ -1,0 +1,2 @@
+### Pre-Alpha V1
+Not even playable yet, but has a functional UI, saving system, and nearly complete month cycles. Next steps will include making maintenance available and implementing the month simulation.
