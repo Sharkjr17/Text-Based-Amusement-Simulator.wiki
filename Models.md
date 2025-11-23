@@ -9,7 +9,7 @@ Models are the actual type of coaster, each type historically having a distinct 
 - "payroll": Number of workers required to operate the ride
 
 
-
+```
 "model": {
         "classic wooden roller coaster": {
             "yearDeveloped": 1884,
@@ -275,3 +275,4 @@ Models are the actual type of coaster, each type historically having a distinct 
             "themeCost": 16000,
             "payroll": 4
         }
+```
